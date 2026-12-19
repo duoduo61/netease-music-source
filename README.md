@@ -36,7 +36,7 @@
 
 **仓库地址**：https://github.com/duoduo61/netease-music-source
 
-**在线导入地址**：
+**在线导入地址**：https://raw.githubusercontent.com/duoduo61/netease-music-source/refs/heads/main/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-1.0.0.js
 
 ## 🔧 安装与使用
 
