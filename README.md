@@ -1,6 +1,6 @@
 # 🎵 网易云音乐音源 (Netease Music Source)
 
-<p align="center"> <img src="https://img.shields.io/badge/version-1.0.0-brightgreen" alt="version"> <img src="https://img.shields.io/badge/license-none-lightgrey" alt="license"> <img src="https://img.shields.io/badge/platform-MusicFree-orange" alt="platform"> <img src="https://img.shields.io/github/stars/duoduo61/wy-musicfree-js?style=social" alt="stars"> </p>
+<p align="center"> <img src="https://img.shields.io/badge/version-1.0.0-brightgreen" alt="version"> <img src="https://img.shields.io/badge/license-none-lightgrey" alt="license"> <img src="https://img.shields.io/badge/platform-MusicFree-orange" alt="platform"> <img src="https://img.shields.io/github/stars/duoduo61/netease-music-source?style=social" alt="stars"> </p>
 
 **网易云音乐音源** 是专为 **MusicFree** 打造的免费网抑云音源插件，历时200+天完成开发，已完成搜索、歌单、专辑、歌手、榜单、歌词、评论与播放地址解析功能。
 
