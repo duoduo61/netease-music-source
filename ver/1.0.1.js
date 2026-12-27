@@ -3,7 +3,7 @@
  * @platform 网易云音乐
  * @version 1.0.1
  * @description 更新内容:
-   v1.0.1(20261222):1.修复评论区bug 2.添加使用说明
+   v1.0.1(20261227):1.修复评论区bug 2.添加使用说明
  * @author duoduo61
  * @homepage https://duoduo61.de5.net/
  * @license none
@@ -1342,4 +1342,4 @@ module.exports = {
   importMusicItem,
   importMusicSheet,
 };
-/*发布时间:2026-12-22*/
+/*发布时间:2026-12-27*/
