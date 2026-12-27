@@ -1,15 +1,9 @@
 /*!
  * @name 网易云音乐
  * @platform 网易云音乐
- * @version 1.0.0
- * @description 开发者的话：现在Musicfree的作者猫头猫已经复活，但音源却一个个失效了(ikun、Huibq、元力均已无法解析)。于是，经过200+天的制作和优化，本音源如愿诞生。
- 如果这个音源对你有些帮助，请给我个免费的关注吧。
- 作者B站:https://space.bilibili.com/3546713002346791
- 本音源仅供交流学习使用，请支持正版，不然杰伦买不起奶茶了[狗头]
-  特别鸣谢：
- 「𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ JS」
- 「GD Studio」
- 「星海音乐」  
+ * @version 1.0.1
+ * @description 更新内容:
+   v1.0.1(20261227):1.修复评论区bug 2.添加使用说明
  * @author duoduo61
  * @homepage https://duoduo61.de5.net/
  * @license none
@@ -1018,10 +1012,9 @@ async function getTopListDetail(topListItem, page) {
 }
 
 
-//
-/*const COMMENT_LIMIT = 20;
+const COMMENT_LIMIT = 20;
 let commentOrder = COMMENT_ORDER === 'latest' ? 'latest' : 'hot';
-*/
+
 function setCommentOrder(order) {
   const v = normalizeOrder(order);
   if (v) commentOrder = v;
@@ -1308,16 +1301,28 @@ async function importMusicSheet(urlLike) {
 
 module.exports = {
   platform: PLATFORM,
-  version: '1.0.0',
+  version: '1.0.1',
   author: 'By.鲸落声屿',
   primaryKey: ['id'],
   cacheControl: 'no-cache',
   defaultSearchType: 'music',
   supportedSearchType: ['music', 'album', 'artist', 'sheet'],
+  description:
+    '网易云音乐 MusicFree 插件\n\n' +
+    '现在Musicfree的作者猫头猫已经复活，并更新到了1.0+版本，但网易云的音源却一个个的失效(ikun、Huibq、元力均已无法解析)。于是，经过200+天的制作和优化，本音源如愿诞生。如果这个音源对你有些帮助，请给我个免费的关注吧。\n\n' +
+    '本音源仅供交流学习使用，请支持正版，不然杰伦买不起奶茶了[狗头]\n\n' +
+    '作者B站:https://space.bilibili.com/3546713002346791\n\n' +
+    '特别鸣谢：\n' +
+    '「𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ JS」\n' +
+    '「GD Studio」\n' +
+    '「星海音乐」\n\n' +
+    'By.鲸落声屿\n',
+
   userVariables: [
     {
       key: 'commentOrder',
-      name: 'hot:热门评论 latest:最新评论（留空默认热门）',
+      name: '评论排序：hot 热门 / latest 最新',
+      hint: '填 hot 看热门评论，填 latest 按时间倒序，留空默认热门',
     },
   ],
   search,
@@ -1337,4 +1342,4 @@ module.exports = {
   importMusicItem,
   importMusicSheet,
 };
-/*发布时间:2026-12-20*/
+/*发布时间:2026-12-27*/
